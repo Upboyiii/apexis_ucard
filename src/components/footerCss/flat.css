@@ -1,0 +1,26 @@
+@media screen and (min-width: 600px) and (max-width: 839px) {
+  .page-contain {
+    margin-top: 124px;
+    max-width: 400px;
+    height: 100%;
+    margin: auto;
+    /* padding-bottom: 50px; */
+    padding: 0 10px 50px;
+    text-align: left;
+  }
+  .page-contain img {
+    height: 33px;
+  }
+  .footer-contain {
+    margin-top: 26px;
+  }
+  .footer-tip {
+    font-family: PingFangSC-Regular;
+    font-size: 14px;
+    color: rgba(31, 33, 31, 0.6);
+    letter-spacing: 0;
+    line-height: 16px;
+    font-weight: 400;
+    margin-right: 15px;
+  }
+}
