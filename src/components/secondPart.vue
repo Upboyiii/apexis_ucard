@@ -35,10 +35,10 @@
           </div>
           <div class="tip2">{{ $t('components.secondPart.561361-8') }}</div>
         </div>
-        <img src="@/assets/01@3x-en.png" alt="" />
+        <img src="@/assets/apexis2.png" alt="" />
       </div>
       <div class="contain">
-        <img src="@/assets/02@3x-en.png" alt="" />
+        <img src="@/assets/apexis3.png" alt="" />
         <div class="tip-contain">
           <div class="tip1">{{ $t('components.secondPart.561361-9') }}</div>
           <div class="tip2">{{ $t('components.secondPart.561361-10') }}</div>
@@ -51,10 +51,10 @@
             {{ $t('components.secondPart.561361-12') }}
           </div>
         </div>
-        <img src="@/assets/03@3x-en.png" alt="" />
+        <img src="@/assets/apexis4.png" alt="" />
       </div>
       <div class="contain">
-        <img src="@/assets/04@3x-en.png" alt="" />
+        <img src="@/assets/apexis5.png" alt="" />
         <div class="tip-contain">
           <div class="tip1">{{ $t('components.secondPart.561361-13') }}</div>
           <div class="tip2">
@@ -72,14 +72,14 @@
           <div class="tip1">{{ $t('components.secondPart.561361-6') }} {{ $t('components.secondPart.561361-7') }}</div>
           <div class="tip2">{{ $t('components.secondPart.561361-8') }}</div>
         </div>
-        <img src="@/assets/01@3x-en.png" alt="" />
+        <img src="@/assets/apexis2.png" alt="" />
       </div>
       <div class="contain">
         <div class="tip-contain">
           <div class="tip1">{{ $t('components.secondPart.561361-9') }}</div>
           <div class="tip2">{{ $t('components.secondPart.561361-10') }}</div>
         </div>
-        <img src="@/assets/02@3x-en.png" alt="" />
+        <img src="@/assets/apexis3.png" alt="" />
       </div>
       <div class="contain">
         <div class="tip-contain">
@@ -88,7 +88,7 @@
             {{ $t('components.secondPart.561361-12') }}
           </div>
         </div>
-        <img src="@/assets/03@3x-en.png" alt="" />
+        <img src="@/assets/apexis4.png" alt="" />
       </div>
       <div class="contain">
         <div class="tip-contain">
@@ -97,7 +97,7 @@
             {{ $t('components.secondPart.561361-14') }}
           </div>
         </div>
-        <img src="@/assets/04@3x-en.png" alt="" />
+        <img src="@/assets/apexis5.png" alt="" />
       </div>
     </div>
   </div>

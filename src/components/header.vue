@@ -11,7 +11,7 @@
     <div class="home-page">
       <!-- 头部 -->
       <div class="header">
-        <img src="@/assets/Unoo-logo@3x.png" alt="" />
+        <img src="@/assets/apexis-logo.svg" alt="Apexis Logo" style="height: 40px;" />
         <div class="header-btn-contain">
           <!-- <div class="header-btn1" @click="toUrl(1)">登录</div> -->
           <!-- <div class="header-btn2" @click="toUrl(2)">注册</div> -->

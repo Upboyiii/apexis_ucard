@@ -20,9 +20,15 @@
   }
   .right-img {
     width: 661px;
+    height: 665px;
     position: absolute;
     top: 0;
     left: 400px;
+    background-image: url(../../assets/apexis1.png);
+    background-color: #000000;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
   }
   .phone-right-img {
     display: none;

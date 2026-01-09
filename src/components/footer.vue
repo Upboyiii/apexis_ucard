@@ -7,7 +7,13 @@
 -->
 <template>
   <div class="page-contain">
-    <img src="@/assets/logo@3x.png" alt="" />
+    <!-- <div class="footer-logo">
+      <svg width="30" height="30" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M50 15L85 85H15L50 15Z" stroke="#00f2ff" stroke-width="8" stroke-linejoin="round"/>
+        <path d="M50 35L70 75H30L50 35Z" fill="#00f2ff"/>
+      </svg>
+      <span class="logo-text">APEXIS</span>
+    </div> -->
     <div class="footer-contain">
       <span class="footer-tip">©2025Apexis . All rights reserved.</span>
       <!-- <span class="footer-tip" @click="toyingsi" style="cursor: pointer">{{ $t("components.footer.342292-0") }}</span> -->
@@ -35,4 +41,19 @@ export default {
 <style src="./footerCss/middle.css" scoped></style>
 <style src="./footerCss/flat.css" scoped></style>
 <style src="./footerCss/min.css" scoped></style>
-<style scoped></style>
+<style scoped>
+.footer-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  opacity: 0.8;
+}
+.logo-text {
+  margin-left: 10px;
+  font-size: 20px;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: 2px;
+}
+</style>

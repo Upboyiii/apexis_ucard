@@ -15,7 +15,7 @@
           <div class="right-contain-tip2">{{ $t("components.firstPart.462772-3") }}</div>
 
           <!-- 移动端显示图片 -->
-          <img class="phone-right-img" src="@/assets/img2@3x-en.png" alt="" />
+          <div class="phone-right-img"></div>
           <div class="phone-down-contain">
             <div slot="reference" class="right-contain-tip3" @click="toDownload(2)">
               <img src="@/assets/ios-icon02.png" class="btn-icon" alt="" />
@@ -76,7 +76,7 @@
             </el-popover>
           </div>
         </div>
-        <img class="right-img" src="@/assets/img2@3x-en.png" alt="" />
+        <div class="right-img"></div>
       </div>
       <div class="footer">
         <div class="footer-title">{{ $t("components.firstPart.462772-5") }}</div>

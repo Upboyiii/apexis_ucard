@@ -46,7 +46,7 @@
       </div>
     </div>
     <div class="download-contain">
-      <img class="bg-img" src="@/assets/05Bg-en.png" alt="" />
+      <img class="bg-img" src="@/assets/apexis6.png" alt="" />
       <div class="info-contain">
         <div class="info-title">{{ $t("components.thirdPart.170720-12") }}</div>
         <div class="info-tip">{{ $t("components.thirdPart.170720-13") }}</div>
@@ -111,12 +111,12 @@ export default {
         if (process.env.NODE_ENV == "production") location.href = "https://play.google.com/store/apps/details?id=com.bytelink.cregispay.card";
       } else if (type == 2) {
         // 苹果
-        if (process.env.NODE_ENV == "production") location.href = "https://www.pgyer.com/apexisceshi";
+        if (process.env.NODE_ENV == "production") location.href = "https://www.pgyer.com/vtronceshi";
       } else {
         if (process.env.NODE_ENV == "production") {
-          location.href = "https://file.vcard-usa.com/app/apexis.apk";
+          location.href = "https://file.vcard-usa.com/app/vtron.apk";
         } else {
-          location.href = "https://file.vcard-usa.com/app/apexis.apk";
+          location.href = "https://file.vcard-usa.com/app/vtron.apk";
         }
       }
     },

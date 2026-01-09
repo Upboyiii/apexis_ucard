@@ -23,6 +23,13 @@
   }
   .phone-right-img {
     width: 552px;
+    height: 0;
+    padding-bottom: 100%;
+    background-image: url(../../assets/apexis1.png);
+    background-color: #000000;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
   }
 
   .right-contain {
