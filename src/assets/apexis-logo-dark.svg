@@ -1,0 +1,11 @@
+<svg width="200" height="60" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M25 10L45 50H5L25 10Z" fill="url(#grad1)"/>
+  <path d="M25 25L35 45H15L25 25Z" fill="white" fill-opacity="0.3"/>
+  <text x="55" y="42" fill="#111827" style="font-family:Arial, sans-serif; font-size:28px; font-weight:900; letter-spacing:2px;">APEXIS</text>
+  <defs>
+    <linearGradient id="grad1" x1="5" y1="10" x2="45" y2="50" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00F2FF"/>
+      <stop offset="1" stop-color="#0066FF"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -3,35 +3,69 @@
  * @Author: jianguo Wang
  * @Date: 2023-12-14 15:29:31
  * @LastEditors: jianguo Wang
- * @LastEditTime: 2025-08-19 10:48:41
+ * @LastEditTime: 2025-01-07 
 -->
 <template>
-  <div class="page-contain">
-    <!-- <div class="footer-logo">
-      <svg width="30" height="30" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M50 15L85 85H15L50 15Z" stroke="#00f2ff" stroke-width="8" stroke-linejoin="round"/>
-        <path d="M50 35L70 75H30L50 35Z" fill="#00f2ff"/>
-      </svg>
-      <span class="logo-text">APEXIS</span>
-    </div> -->
-    <div class="footer-contain">
-      <span class="footer-tip">©2025Apexis . All rights reserved.</span>
-      <!-- <span class="footer-tip" @click="toyingsi" style="cursor: pointer">{{ $t("components.footer.342292-0") }}</span> -->
-      <!-- <span class="footer-tip">{{ $t("components.footer.342292-1") }}</span> -->
+  <footer class="footer-wrapper">
+    <div class="footer-container">
+      <!-- Main content area - 3 column layout -->
+      <div class="footer-grid">
+        <!-- Left - Logo -->
+        <div class="footer-logo-section">
+          <div class="footer-logo-wrapper">
+            <img src="@/assets/apexis-logo-dark.svg" alt="Apexis Logo" class="footer-logo" />
+          </div>
+        </div>
+
+        <!-- Middle - Contact Info -->
+        <div class="footer-section">
+          <h4 class="footer-section-title">Contact Us</h4>
+          <div class="footer-links">
+            <a href="mailto:info@apexis.me" class="footer-contact-item">
+              <svg class="footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m2 7 10 7 10-7" />
+              </svg>
+              <span>info@apexis.me</span>
+            </a>
+            <div class="footer-contact-item">
+              <svg class="footer-icon footer-icon-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <address class="footer-address">
+                1 NORTH BRIDGE ROAD, #07-08<br />
+                HIGH STREET CENTRE, SINGAPORE
+              </address>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right - Legal -->
+        <div class="footer-section">
+          <h4 class="footer-section-title">Legal</h4>
+          <nav class="footer-nav">
+            <router-link to="/disclaimer" class="footer-link">Disclaimer</router-link>
+            <router-link to="/privacy" class="footer-link">Privacy Policy</router-link>
+            <router-link to="/terms" class="footer-link">Terms & Conditions</router-link>
+            <router-link to="/legal-info" class="footer-link">Legal Info</router-link>
+          </nav>
+        </div>
+      </div>
+
+      <!-- Copyright section -->
+      <div class="footer-copyright">
+        <p class="footer-copyright-text">©2025 APEXIS PTE. LTD. All rights reserved.</p>
+      </div>
     </div>
-  </div>
+  </footer>
 </template>
 
 <script>
 export default {
-  name: "headerPart",
+  name: "footerPart",
   props: {
     msg: String,
-  },
-  methods: {
-    toyingsi() {
-      this.$router.push({ name: "agreement" });
-    },
   },
 };
 </script>
@@ -41,19 +75,4 @@ export default {
 <style src="./footerCss/middle.css" scoped></style>
 <style src="./footerCss/flat.css" scoped></style>
 <style src="./footerCss/min.css" scoped></style>
-<style scoped>
-.footer-logo {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 20px;
-  opacity: 0.8;
-}
-.logo-text {
-  margin-left: 10px;
-  font-size: 20px;
-  font-weight: 800;
-  color: #fff;
-  letter-spacing: 2px;
-}
-</style>
+<style scoped></style>
